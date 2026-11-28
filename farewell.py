@@ -1,0 +1,1 @@
+print("\nEnjoy the rest of your stay at Lakeside Resort!")
