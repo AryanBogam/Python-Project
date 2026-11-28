@@ -1,0 +1,10 @@
+print("\n----------------------------------------------")
+print("How can we help you today?")
+print("1. WiFi Password & Internet Issues")
+print("2. Request Room Service / Extra Towels")
+print("3. File a Complaint")
+print("4. Talk to a Live Human Agent")
+print("5. Exit & Close Chat")
+print("==============================================")
+
+choice = input("Please enter a number (1-5): ")
