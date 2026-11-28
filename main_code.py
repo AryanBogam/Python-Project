@@ -19,10 +19,10 @@ def get_menu_choice():
 
 # Sub-problem 2.2: WiFi Assistance Handler
 def handle_wifi():
-    print("\n WiFi Information:")
+    print("\nWiFi Information:")
     print("• Network Name: Lakeview_Guest_WiFi")
     print("• Password: HappyLake2026")
-    print("\n Tip: If it fails, try turning your device's WiFi off and on.")
+    print("\nTip: If it fails, try turning your device's WiFi off and on.")
 
 # Sub-problem 2.3: Room Service Handler
 def handle_room_service():
@@ -36,14 +36,21 @@ def handle_room_service():
         print("Invalid input. Please enter a number for the room number.")
 
     items = input("What do you need? (e.g., extra towels, water): ")
-    print("\n Success: " + items + " will be brought to Room " + room_number + " in 10-15 minutes.")
+    print("\nSuccess: " + items + " will be brought to Room " + room_number + " in 10-15 minutes.")
 
 # Sub-problem 2.4: Complaint Registration Handler
 def handle_complaint():
-    print("\n File a Complaint:")
-    room_number = input("What is your room number? ")
+    print("\nFile a Complaint:")
+
+    # Keep asking until the user enters a valid number
+    while True:
+        room_number = input("What is your room number? ").strip()
+        if room_number.isdigit():
+            break
+        print("Invalid input. Please enter a number for the room number.")
+
     complaint = input("Please describe the issue: ")
-    print("\n Fixed: Maintenance sent to Room " + room_number + " to fix: " + complaint + ".")
+    print("\nFixed: Maintenance sent to Room " + room_number + " to fix: " + complaint + ".")
 
 # Sub-problem 2.5: Live Agent Escalation Handler
 def handle_live_agent():
